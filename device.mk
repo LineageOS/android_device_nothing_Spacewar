@@ -327,6 +327,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
 
+$(call soong_config_set,nothing_sensors,tp_udfps_path,/sys/class/spi_master/spi0/spi0.0/fts_gesture_fod_pressed)
+
 # Telephony
 PRODUCT_PACKAGES += \
     CarrierConfigOverlay \
