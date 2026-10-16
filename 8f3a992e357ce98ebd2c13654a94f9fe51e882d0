@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2938a7c5_96f76e26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-10-16T06:25:28Z",
+      "side": 1,
+      "message": "Doesnt building the Doze package require the PRODUCT_PACKAGES declaration in device.mk now?",
+      "revId": "8f3a992e357ce98ebd2c13654a94f9fe51e882d0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
