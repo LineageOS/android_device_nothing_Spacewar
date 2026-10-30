@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6618defc_8deb533c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-10-30T22:53:25Z",
+      "side": 1,
+      "message": "This is not what my original change was doing, why are you copying the a2dp offload disabled config to the normal place?",
+      "revId": "e79f302beda9f7f238fe68218aec03e192d046d5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
