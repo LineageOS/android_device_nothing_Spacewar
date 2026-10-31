@@ -16,6 +16,24 @@
       "message": "Please leave V+1 on the chain whenever fully tested and ready",
       "revId": "bfdfecd9ae6eea01eb786073768c5a229b62a5b5",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9003fcb9_acc6cbc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38217
+      },
+      "writtenOn": "2026-10-31T13:17:37Z",
+      "side": 1,
+      "message": "I\u0027ll abandon these for now and restore them once they\u0027re fully tested.",
+      "parentUuid": "27e56637_cf50167a",
+      "revId": "bfdfecd9ae6eea01eb786073768c5a229b62a5b5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
